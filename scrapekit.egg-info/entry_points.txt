@@ -1,0 +1,2 @@
+[console_scripts]
+scrapekit = scrapekit.cli:main
